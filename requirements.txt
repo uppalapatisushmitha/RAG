@@ -1,0 +1,10 @@
+ streamlit
+ qdrant-client
+ langchain
+ langchain-community
+ langchain-core
+ google-generativeai
+ pydantic
+ protobuf
+ sentence-transformers
+ rank-bm25
